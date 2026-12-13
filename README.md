@@ -28,17 +28,14 @@ Busco uma oportunidade de estágio para colocar meus conhecimentos em prática, 
 
 1. Consulta de Signos
 
--Aplicação web desenvolvida academicamente.
+- Aplicação web desenvolvida academicamente.
+- PHP, HTML, CSS e XML.
+- Consulta de signo a partir da data de nascimento.
 
--PHP, HTML, CSS e XML.
+2. Simulação de Computação em Nuvem
 
--Consulta de signo a partir da data de nascimento.
-
-3. Simulação de Computação em Nuvem
-
--Projeto acadêmico utilizando Java e CloudSim.
-
--Estudo e simulação de ambientes de computação em nuvem.
+- Projeto acadêmico utilizando Java e CloudSim.
+- Estudo e simulação de ambientes de computação em nuvem
 
 Novos projetos serão adicionados conforme minha evolução na programação.
 
