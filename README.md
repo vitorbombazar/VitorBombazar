@@ -26,7 +26,17 @@ Busco uma oportunidade de estágio para colocar meus conhecimentos em prática, 
 
 📂 Projetos
 
-Em breve, projetos acadêmicos e pessoais estarão disponíveis neste perfil!
+1. Consulta de Signos
+-Aplicação web desenvolvida academicamente.
+-PHP, HTML, CSS e XML.
+-Consulta de signo a partir da data de nascimento.
+
+2. Simulação de Computação em Nuvem
+-Projeto acadêmico utilizando Java e CloudSim.
+-Estudo e simulação de ambientes de computação em nuvem.
+
+Novos projetos serão adicionados conforme minha evolução na programação.
+
 
 📫 Contato
 
